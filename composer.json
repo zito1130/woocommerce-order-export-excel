@@ -1,0 +1,13 @@
+{
+  "name": "zito/woocommerce-order-export-excel",
+  "description": "WooCommerce 訂單匯出為 Excel 插件",
+  "type": "project",
+  "require": {
+    "phpoffice/phpspreadsheet": "^1.29"
+  },
+  "autoload": {
+    "psr-4": {
+      "WOOExport\\": "includes/"
+    }
+  }
+}
